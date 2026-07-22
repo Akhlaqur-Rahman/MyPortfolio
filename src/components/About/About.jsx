@@ -188,7 +188,7 @@ const About = () => {
             {/* Resume button shortcut */}
             <div className="pt-4">
               <a
-                href="/Akhlaqur_Rahman-Resume.pdf"
+                href="/Akhlaqur_Rahman_Resume.pdf"
                 className="inline-flex items-center space-x-2 text-sm font-semibold text-accent hover:text-white transition-colors duration-300"
               >
                 <span>Download Resume</span>
