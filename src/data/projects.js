@@ -201,7 +201,7 @@ export const projectsData = [
 
     liveUrl: "#",
 
-    githubUrl: "#",
+    githubUrl: "https://github.com/Akhlaqur-Rahman/GraphRag-Movie-Query-System",
 
     category: "AI / GenAI"
   }
