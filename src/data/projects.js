@@ -155,6 +155,60 @@ export const projectsData = [
     category: "Full Stack"
   },
 
+
+    {
+    id: "pdf-rag",
+
+    title: "PDF RAG ASSISTANT",
+
+    subtitle: "AI-Powered PDF RAG Assistant",
+
+    shortDescription:
+      "An AI-powered PDF assistant that lets users upload documents, ask context-aware questions, and receive answers with relevant source references.",
+
+    description:
+      "Ask Your PDF is a RAG-based AI application that processes PDF documents, generates semantic embeddings, stores them in Pinecone, and uses Google Gemini to provide context-aware answers from the uploaded document.",
+
+    image:
+      "/pdf-rag.png",
+
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "Google Gemini",
+      "LangChain",
+      "Pinecone",
+      "SSE"
+    ],
+
+    features: [
+      "PDF upload and intelligent document indexing.",
+      "Gemini-powered RAG-based question answering.",
+      "Pinecone semantic vector search.",
+      "Relevant source references with AI answers.",
+      "Real-time PDF indexing progress.",
+      "Multi-document management and chat history."
+    ],
+
+    challenges: [
+      "Building an efficient PDF-to-vector RAG pipeline.",
+      "Handling real-time indexing progress and document management."
+    ],
+
+    solutions: [
+      "Implemented LangChain-based chunking and Gemini embeddings with Pinecone vector storage.",
+      "Used SSE for real-time indexing updates and document-specific namespaces for retrieval."
+    ],
+
+    liveUrl: "https://pdf-rag-assistant-7qgf.vercel.app",
+
+    githubUrl: "https://github.com/Akhlaqur-Rahman/PDF-RAG-Assistant",
+
+    category: "AI / GenAI"
+  },
+
+
   {
     id: "graphrag",
 
